@@ -3,6 +3,7 @@ import 'dart:convert';
 import 'package:flutter/services.dart';
 
 import '../models/wiki_entry.dart';
+import 'wiki_repository.dart';
 
 class WikiDataLoader {
   const WikiDataLoader();
@@ -16,5 +17,9 @@ class WikiDataLoader {
         .whereType<Map<String, dynamic>>()
         .map(WikiEntry.fromJson)
         .toList(growable: false);
+  }
+
+  Future<WikiRepository> loadRepository() async {
+    return WikiRepository(await loadEntries());
   }
 }
