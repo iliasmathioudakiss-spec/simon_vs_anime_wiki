@@ -31,6 +31,36 @@
       "relatedEntryIds": ["simon", "alex-costa", "john-petrucci"]
     },
     {
+      "id": "alex-costa",
+      "category": "characters",
+      "title": "Alex Costa",
+      "summary": "Μέλος της ομάδας Simon και ιδρυτής της Forte Series.",
+      "aliases": [],
+      "tags": ["simon-team"],
+      "content": "Η πλήρης καταχώρηση του Alex θα συμπληρωθεί από το οργανωμένο lore.",
+      "relatedEntryIds": ["simon-team"]
+    },
+    {
+      "id": "john-petrucci",
+      "category": "characters",
+      "title": "John Petrucci",
+      "summary": "Μέλος της ομάδας Simon και μουσικός με κοσμική δύναμη.",
+      "aliases": [],
+      "tags": ["simon-team"],
+      "content": "Η πλήρης καταχώρηση του Petrucci θα συμπληρωθεί από το οργανωμένο lore.",
+      "relatedEntryIds": ["simon-team"]
+    },
+    {
+      "id": "anime-forces",
+      "category": "factions",
+      "title": "Δυνάμεις Anime",
+      "summary": "Η αντίπαλη δύναμη που εισβάλλει στον κόσμο του Simon.",
+      "aliases": ["Anime"],
+      "tags": ["opposition"],
+      "content": "Η πλήρης καταχώρηση της φατρίας θα συμπληρωθεί από το οργανωμένο lore.",
+      "relatedEntryIds": ["eren"]
+    },
+    {
       "id": "simon-sword",
       "category": "items",
       "title": "Σπαθί Simon",
