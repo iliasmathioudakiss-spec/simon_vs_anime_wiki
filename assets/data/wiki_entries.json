@@ -1,0 +1,44 @@
+{
+  "entries": [
+    {
+      "id": "simon",
+      "category": "characters",
+      "title": "Moses Daddy Simon",
+      "summary": "Ηγέτης των υπερασπιστών της πόλης.",
+      "aliases": ["Simon", "Σίμον"],
+      "tags": ["central", "simon-team"],
+      "content": "Η πλήρης καταχώρηση του Simon θα συμπληρωθεί από το οργανωμένο lore.",
+      "relatedEntryIds": ["simon-team", "simon-sword"]
+    },
+    {
+      "id": "eren",
+      "category": "characters",
+      "title": "Eren",
+      "summary": "Αρχηγός των Anime και αντίπαλος του Simon.",
+      "aliases": ["Eren Yeager", "Ερέν"],
+      "tags": ["central", "anime"],
+      "content": "Η πλήρης καταχώρηση του Eren θα συμπληρωθεί από το οργανωμένο lore.",
+      "relatedEntryIds": ["anime-forces"]
+    },
+    {
+      "id": "simon-team",
+      "category": "factions",
+      "title": "Ομάδα Simon",
+      "summary": "Οι υπερασπιστές της πόλης.",
+      "aliases": [],
+      "tags": ["alliance"],
+      "content": "Η σύνθεση και η ιστορία της ομάδας θα συμπληρωθούν.",
+      "relatedEntryIds": ["simon", "alex-costa", "john-petrucci"]
+    },
+    {
+      "id": "simon-sword",
+      "category": "items",
+      "title": "Σπαθί Simon",
+      "summary": "Το σπαθί που χρησιμοποιεί ο Simon στην τελική μονομαχία.",
+      "aliases": [],
+      "tags": ["weapon"],
+      "content": "Η πλήρης περιγραφή του αντικειμένου θα συμπληρωθεί.",
+      "relatedEntryIds": ["simon"]
+    }
+  ]
+}
