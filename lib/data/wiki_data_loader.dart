@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 
 import '../models/wiki_entry.dart';
 import 'wiki_repository.dart';
+import 'wiki_data_validator.dart';
 
 class WikiDataLoader {
   const WikiDataLoader();
@@ -20,6 +21,12 @@ class WikiDataLoader {
   }
 
   Future<WikiRepository> loadRepository() async {
-    return WikiRepository(await loadEntries());
+    final entries = await loadEntries();
+    const validator = WikiDataValidator();
+    final errors = validator.validate(entries);
+    if (errors.isNotEmpty) {
+      throw FormatException('Invalid wiki data:\n${errors.join('\n')}');
+    }
+    return WikiRepository(entries);
   }
 }

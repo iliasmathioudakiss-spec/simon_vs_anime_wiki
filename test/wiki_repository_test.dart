@@ -1,6 +1,7 @@
 import 'package:flutter_test/flutter_test.dart';
 
 import 'package:simon_vs_anime_wiki/data/wiki_repository.dart';
+import 'package:simon_vs_anime_wiki/data/wiki_data_validator.dart';
 import 'package:simon_vs_anime_wiki/models/wiki_entry.dart';
 
 void main() {
@@ -51,5 +52,37 @@ void main() {
     final simon = repository.findById('simon')!;
     expect(repository.relatedTo(simon).single.id, 'simon-sword');
     expect(repository.linkedFrom('simon').single.id, 'simon-sword');
+  });
+
+  test('reports missing related entry ids', () {
+    const invalidEntry = WikiEntry(
+      id: 'broken',
+      category: 'items',
+      title: 'Broken item',
+      summary: '',
+      relatedEntryIds: ['does-not-exist'],
+    );
+
+    final errors = const WikiDataValidator().validate([invalidEntry]);
+    expect(errors, contains('broken references missing entry: does-not-exist'));
+  });
+
+  test('reports duplicate ids and missing titles', () {
+    const first = WikiEntry(
+      id: 'duplicate',
+      category: 'items',
+      title: 'First',
+      summary: '',
+    );
+    const second = WikiEntry(
+      id: 'duplicate',
+      category: 'items',
+      title: '',
+      summary: '',
+    );
+
+    final errors = const WikiDataValidator().validate([first, second]);
+    expect(errors, contains('Duplicate entry id: duplicate'));
+    expect(errors, contains('Entry duplicate has an empty title'));
   });
 }
