@@ -1,88 +1,159 @@
 import 'package:flutter/material.dart';
 
-void main() {
-  runApp(const SimonVsAnimeWikiApp());
-}
+import 'data/wiki_catalog.dart';
+import 'data/wiki_categories.dart';
+import 'data/wiki_repository.dart';
+import 'models/wiki_entry.dart';
+
+void main() => runApp(const SimonVsAnimeWikiApp());
 
 class SimonVsAnimeWikiApp extends StatelessWidget {
   const SimonVsAnimeWikiApp({super.key});
 
   @override
   Widget build(BuildContext context) {
+    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xff9b6cff), brightness: Brightness.dark);
     return MaterialApp(
       title: 'Simon vs Anime Wiki',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(
-        brightness: Brightness.dark,
-        colorScheme: ColorScheme.fromSeed(
-          seedColor: const Color(0xff9b6cff),
-          brightness: Brightness.dark,
-        ),
-        scaffoldBackgroundColor: const Color(0xff0e0d16),
-        useMaterial3: true,
+      theme: ThemeData(brightness: Brightness.dark, colorScheme: scheme, scaffoldBackgroundColor: const Color(0xff0a0910), cardColor: const Color(0xff15131f), useMaterial3: true),
+      home: FutureBuilder<WikiCatalog>(
+        future: WikiCatalog.load(),
+        builder: (context, snapshot) {
+          if (snapshot.connectionState != ConnectionState.done) return const _LoadingPage();
+          if (snapshot.hasError) return _ErrorPage(error: snapshot.error.toString());
+          return WikiHomePage(catalog: snapshot.data!);
+        },
       ),
-      home: const WikiHomePage(),
     );
   }
 }
 
 class WikiHomePage extends StatelessWidget {
-  const WikiHomePage({super.key});
-
-  static const categories = <({String title, IconData icon, String subtitle})>[
-    (title: 'Χαρακτήρες', icon: Icons.people_alt_outlined, subtitle: 'Ήρωες, αντίπαλοι και σύμμαχοι'),
-    (title: 'Φατρίες', icon: Icons.groups_outlined, subtitle: 'Ομάδες και οργανισμοί'),
-    (title: 'Δυνάμεις', icon: Icons.auto_awesome_outlined, subtitle: 'Ικανότητες, τεχνικές και πρωτόκολλα'),
-    (title: 'Αντικείμενα', icon: Icons.inventory_2_outlined, subtitle: 'Όπλα, artifacts και σύμβολα'),
-    (title: 'Τοποθεσίες', icon: Icons.location_on_outlined, subtitle: 'Μέρη, realms και πεδία μάχης'),
-    (title: 'Timeline', icon: Icons.timeline_outlined, subtitle: 'Κεφάλαια και σημαντικά γεγονότα'),
-  ];
+  const WikiHomePage({required this.catalog, super.key});
+  final WikiCatalog catalog;
 
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      appBar: AppBar(
-        title: const Text('Simon vs Anime'),
-        actions: [
-          IconButton(
-            onPressed: () {},
-            icon: const Icon(Icons.search),
-            tooltip: 'Αναζήτηση',
+      body: CustomScrollView(
+        slivers: [
+          SliverAppBar(
+            expandedHeight: 230,
+            pinned: true,
+            backgroundColor: const Color(0xff0a0910),
+            flexibleSpace: FlexibleSpaceBar(
+              title: const Text('SIMON VS ANIME'),
+              background: Container(
+                decoration: const BoxDecoration(gradient: LinearGradient(colors: [Color(0xff22153d), Color(0xff0a0910)], begin: Alignment.topLeft, end: Alignment.bottomRight)),
+                child: const Center(child: Icon(Icons.auto_awesome, size: 72, color: Color(0xffffc857))),
+              ),
+            ),
           ),
+          SliverToBoxAdapter(child: Padding(padding: const EdgeInsets.fromLTRB(20, 24, 20, 16), child: Text('Το αρχείο ενός κόσμου που βασίζεται σε αληθινά γεγονότα… μπορεί και όχι.', style: Theme.of(context).textTheme.titleMedium?.copyWith(color: Colors.white70, height: 1.4)))),
+          SliverPadding(
+            padding: const EdgeInsets.symmetric(horizontal: 16),
+            sliver: SliverList.builder(
+              itemCount: wikiCategories.length,
+              itemBuilder: (context, index) {
+                final category = wikiCategories[index];
+                return _CategoryCard(category: category, count: catalog.repository.byCategory(category.id).length, onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => CategoryPage(catalog: catalog, category: category))));
+              },
+            ),
+          ),
+          const SliverToBoxAdapter(child: SizedBox(height: 24)),
         ],
       ),
+    );
+  }
+}
+
+class CategoryPage extends StatefulWidget {
+  const CategoryPage({required this.catalog, required this.category, super.key});
+  final WikiCatalog catalog;
+  final WikiCategory category;
+
+  @override
+  State<CategoryPage> createState() => _CategoryPageState();
+}
+
+class _CategoryPageState extends State<CategoryPage> {
+  String query = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final entries = widget.catalog.repository.search(query).where((entry) => entry.category == widget.category.id).toList(growable: false);
+    return Scaffold(
+      appBar: AppBar(title: Text(widget.category.title)),
+      body: Column(
+        children: [
+          Padding(padding: const EdgeInsets.all(16), child: TextField(decoration: InputDecoration(hintText: 'Αναζήτηση ${widget.category.title.toLowerCase()}...', prefixIcon: const Icon(Icons.search), filled: true, fillColor: const Color(0xff15131f), border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none)), onChanged: (value) => setState(() => query = value))),
+          Expanded(child: entries.isEmpty ? const Center(child: Text('Δεν υπάρχουν καταχωρήσεις ακόμα.')) : ListView.builder(padding: const EdgeInsets.symmetric(horizontal: 16), itemCount: entries.length, itemBuilder: (context, index) => _EntryCard(entry: entries[index], onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => EntryPage(repository: widget.catalog.repository, entry: entries[index])))))),
+        ],
+      ),
+    );
+  }
+}
+
+class EntryPage extends StatelessWidget {
+  const EntryPage({required this.repository, required this.entry, super.key});
+  final WikiRepository repository;
+  final WikiEntry entry;
+
+  @override
+  Widget build(BuildContext context) {
+    final related = repository.relatedTo(entry);
+    return Scaffold(
+      appBar: AppBar(title: Text(entry.title)),
       body: ListView(
         padding: const EdgeInsets.all(20),
         children: [
-          Text(
-            'Το Wiki του κόσμου',
-            style: Theme.of(context).textTheme.headlineMedium?.copyWith(
-                  fontWeight: FontWeight.w800,
-                ),
-          ),
-          const SizedBox(height: 8),
-          Text(
-            'Μια offline εγκυκλοπαίδεια για το Simon vs Anime.',
-            style: Theme.of(context).textTheme.bodyLarge?.copyWith(
-                  color: Colors.white70,
-                ),
-          ),
-          const SizedBox(height: 28),
-          for (final category in categories) ...[
-            Card(
-              child: ListTile(
-                contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8),
-                leading: Icon(category.icon, size: 30),
-                title: Text(category.title),
-                subtitle: Text(category.subtitle),
-                trailing: const Icon(Icons.chevron_right),
-                onTap: () {},
-              ),
-            ),
-            const SizedBox(height: 10),
+          Text(entry.title, style: Theme.of(context).textTheme.headlineMedium),
+          if (entry.aliases.isNotEmpty) ...[const SizedBox(height: 8), Text(entry.aliases.join(' • '), style: const TextStyle(color: Colors.white54))],
+          const SizedBox(height: 24),
+          Text(entry.summary, style: Theme.of(context).textTheme.titleMedium),
+          const SizedBox(height: 24),
+          Text(entry.content, style: const TextStyle(height: 1.6, color: Colors.white70)),
+          if (related.isNotEmpty) ...[
+            const SizedBox(height: 32),
+            Text('Συνδέσεις', style: Theme.of(context).textTheme.titleLarge),
+            const SizedBox(height: 8),
+            for (final linked in related) ListTile(contentPadding: EdgeInsets.zero, title: Text(linked.title), subtitle: Text(linked.summary), trailing: const Icon(Icons.chevron_right), onTap: () => Navigator.push(context, MaterialPageRoute(builder: (_) => EntryPage(repository: repository, entry: linked)))),
           ],
         ],
       ),
     );
   }
+}
+
+class _CategoryCard extends StatelessWidget {
+  const _CategoryCard({required this.category, required this.count, required this.onTap});
+  final WikiCategory category;
+  final int count;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 12), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), leading: Icon(category.icon, size: 30, color: const Color(0xffffc857)), title: Text(category.title), subtitle: Text('${category.subtitle}\n$count καταχωρήσεις'), isThreeLine: true, trailing: const Icon(Icons.chevron_right), onTap: onTap));
+}
+
+class _EntryCard extends StatelessWidget {
+  const _EntryCard({required this.entry, required this.onTap});
+  final WikiEntry entry;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 10), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), title: Text(entry.title), subtitle: Text(entry.summary), trailing: const Icon(Icons.chevron_right), onTap: onTap));
+}
+
+class _LoadingPage extends StatelessWidget {
+  const _LoadingPage();
+  @override
+  Widget build(BuildContext context) => const Scaffold(body: Center(child: CircularProgressIndicator()));
+}
+
+class _ErrorPage extends StatelessWidget {
+  const _ErrorPage({required this.error});
+  final String error;
+  @override
+  Widget build(BuildContext context) => Scaffold(body: Center(child: Padding(padding: const EdgeInsets.all(24), child: Text('Αδυναμία φόρτωσης wiki:\n$error'))));
 }

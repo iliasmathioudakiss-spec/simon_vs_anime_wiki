@@ -192,3 +192,32 @@
 - tests για τις βασικές λειτουργίες.
 
 Το επόμενο στάδιο είναι UI και navigation. Εκεί θα χρειαστεί πρώτα να συμφωνήσουμε την αισθητική, τη διάταξη της αρχικής σελίδας, το στιλ των cards και τη σελίδα λεπτομερειών.
+
+## Αλλαγή 007 — Πρώτο λειτουργικό UI prototype
+
+### Πηγή αισθητικής
+
+Το DOCX του βιβλίου έδειξε ότι η εφαρμογή χρειάζεται αισθητική modern/cosmic fantasy και όχι medieval wiki. Το prototype χρησιμοποιεί σκούρο background, μωβ κοσμικό gradient, χρυσό accent για τον Simon και futuristic archive λογική.
+
+### `lib/main.dart`
+
+Το αρχικό placeholder UI αντικαταστάθηκε με λειτουργικό prototype:
+
+- `WikiHomePage`: themed αρχική σελίδα με hero header και κατηγορίες.
+- `CategoryPage`: σελίδα κατηγορίας με offline αναζήτηση και λίστα καταχωρήσεων.
+- `EntryPage`: σελίδα λεπτομερειών με τίτλο, aliases, περίληψη, περιεχόμενο και συνδέσεις.
+- Οι συνδέσεις ανοίγουν η μία την άλλη μέσω του repository.
+- Το `FutureBuilder` φορτώνει το `WikiCatalog` κατά την εκκίνηση.
+- Υπάρχουν loading και error states.
+
+### Πρώτη οπτική κατεύθυνση
+
+Το prototype έχει προσωρινά dark cosmic theme, purple gradient, gold accents, thematic cards και απλό mobile navigation stack.
+
+### Περιορισμός prototype
+
+Το UI χρησιμοποιεί τα τέσσερα δείγματα JSON και όχι ακόμα όλο το περιεχόμενο του βιβλίου. Η δομή είναι έτοιμη ώστε να προστεθούν οι πλήρεις καταχωρήσεις χωρίς να ξαναγραφτούν οι οθόνες.
+
+### Επόμενο βήμα
+
+Το prototype χρειάζεται δοκιμή από τον χρήστη. Με βάση την εμπειρία χρήσης θα αποφασιστούν αλλαγές σε χρώματα, typography, artwork, cards, transitions και spoiler presentation.
