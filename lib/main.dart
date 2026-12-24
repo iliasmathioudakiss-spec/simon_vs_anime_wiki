@@ -46,7 +46,23 @@ class WikiHomePage extends StatelessWidget {
               title: const Text('SIMON VS ANIME'),
               background: Container(
                 decoration: const BoxDecoration(gradient: LinearGradient(colors: [Color(0xff0d47a1), Color(0xff06101d)], begin: Alignment.topLeft, end: Alignment.bottomRight)),
-                child: const Center(child: FootballJersey(number: '27')),
+                child: const Center(
+                  child: Text(
+                    'SIMON VS ANIME',
+                    textAlign: TextAlign.center,
+                    style: TextStyle(
+                      fontFamily: 'serif',
+                      fontSize: 30,
+                      fontWeight: FontWeight.w900,
+                      letterSpacing: 2.5,
+                      color: Color(0xffe6f4ff),
+                      shadows: [
+                        Shadow(color: Color(0xff1976d2), blurRadius: 18),
+                        Shadow(color: Colors.black, offset: Offset(2, 3), blurRadius: 5),
+                      ],
+                    ),
+                  ),
+                ),
               ),
             ),
           ),
@@ -187,56 +203,6 @@ class _BookCard extends StatelessWidget {
       ),
     );
   }
-}
-
-class FootballJersey extends StatelessWidget {
-  const FootballJersey({required this.number, super.key});
-
-  final String number;
-
-  @override
-  Widget build(BuildContext context) {
-    return CustomPaint(
-      size: const Size(120, 110),
-      painter: _FootballJerseyPainter(number: number),
-    );
-  }
-}
-
-class _FootballJerseyPainter extends CustomPainter {
-  const _FootballJerseyPainter({required this.number});
-
-  final String number;
-
-  @override
-  void paint(Canvas canvas, Size size) {
-    final body = Path()
-      ..moveTo(size.width * .30, size.height * .18)
-      ..lineTo(size.width * .12, size.height * .34)
-      ..lineTo(size.width * .22, size.height * .58)
-      ..lineTo(size.width * .34, size.height * .48)
-      ..lineTo(size.width * .34, size.height * .92)
-      ..lineTo(size.width * .66, size.height * .92)
-      ..lineTo(size.width * .66, size.height * .48)
-      ..lineTo(size.width * .78, size.height * .58)
-      ..lineTo(size.width * .88, size.height * .34)
-      ..lineTo(size.width * .70, size.height * .18)
-      ..quadraticBezierTo(size.width * .50, size.height * .28, size.width * .30, size.height * .18)
-      ..close();
-
-    canvas.drawShadow(body, Colors.black, 8, true);
-    canvas.drawPath(body, Paint()..color = const Color(0xff1976d2));
-    canvas.drawPath(body, Paint()..color = const Color(0xff90caf9)..style = PaintingStyle.stroke..strokeWidth = 3);
-
-    final textPainter = TextPainter(
-      text: TextSpan(text: number, style: const TextStyle(color: Colors.white, fontSize: 32, fontWeight: FontWeight.w900)),
-      textDirection: TextDirection.ltr,
-    )..layout();
-    textPainter.paint(canvas, Offset((size.width - textPainter.width) / 2, size.height * .45));
-  }
-
-  @override
-  bool shouldRepaint(covariant _FootballJerseyPainter oldDelegate) => oldDelegate.number != number;
 }
 
 class _EntryCard extends StatelessWidget {
