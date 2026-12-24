@@ -41,6 +41,7 @@ class WikiHomePage extends StatelessWidget {
           SliverAppBar(
             expandedHeight: 230,
             pinned: true,
+            centerTitle: true,
             backgroundColor: const Color(0xff0b0a0a),
             flexibleSpace: FlexibleSpaceBar(
               title: const Text(
