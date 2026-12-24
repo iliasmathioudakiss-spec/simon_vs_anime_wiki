@@ -43,7 +43,7 @@ class WikiHomePage extends StatelessWidget {
             pinned: true,
             backgroundColor: const Color(0xff0a0910),
             flexibleSpace: FlexibleSpaceBar(
-              title: const Text('SIMON VS ANIME'),
+              title: null,
               background: Container(
                 child: Stack(
                   fit: StackFit.expand,
