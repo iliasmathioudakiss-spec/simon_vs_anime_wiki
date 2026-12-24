@@ -45,9 +45,21 @@ class WikiHomePage extends StatelessWidget {
             flexibleSpace: FlexibleSpaceBar(
               title: const Text('SIMON VS ANIME'),
               background: Container(
-                decoration: const BoxDecoration(gradient: LinearGradient(colors: [Color(0xff0d47a1), Color(0xff06101d)], begin: Alignment.topLeft, end: Alignment.bottomRight)),
-                child: const Center(
-                  child: Text(
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    Image.asset('assets/images/home_background.png', fit: BoxFit.cover),
+                    Container(color: const Color(0xff06101d).withValues(alpha: .64)),
+                    Container(
+                      decoration: const BoxDecoration(
+                        gradient: LinearGradient(
+                          colors: [Color(0x331e88e5), Color(0xcc06101d)],
+                          begin: Alignment.topCenter,
+                          end: Alignment.bottomCenter,
+                        ),
+                      ),
+                    ),
+                    const Center(child: Text(
                     'SIMON VS ANIME',
                     textAlign: TextAlign.center,
                     style: TextStyle(
@@ -61,7 +73,8 @@ class WikiHomePage extends StatelessWidget {
                         Shadow(color: Colors.black, offset: Offset(2, 3), blurRadius: 5),
                       ],
                     ),
-                  ),
+                  )),
+                  ],
                 ),
               ),
             ),
