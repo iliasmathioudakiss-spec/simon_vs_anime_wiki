@@ -12,11 +12,11 @@ class SimonVsAnimeWikiApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xff9b6cff), brightness: Brightness.dark);
+    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xff1976d2), brightness: Brightness.dark);
     return MaterialApp(
       title: 'Simon vs Anime Wiki',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(brightness: Brightness.dark, colorScheme: scheme, scaffoldBackgroundColor: const Color(0xff0a0910), cardColor: const Color(0xff15131f), useMaterial3: true),
+      theme: ThemeData(brightness: Brightness.dark, colorScheme: scheme, scaffoldBackgroundColor: const Color(0xff06101d), cardColor: const Color(0xff0d1b2d), useMaterial3: true),
       home: FutureBuilder<WikiCatalog>(
         future: WikiCatalog.load(),
         builder: (context, snapshot) {
@@ -45,8 +45,8 @@ class WikiHomePage extends StatelessWidget {
             flexibleSpace: FlexibleSpaceBar(
               title: const Text('SIMON VS ANIME'),
               background: Container(
-                decoration: const BoxDecoration(gradient: LinearGradient(colors: [Color(0xff22153d), Color(0xff0a0910)], begin: Alignment.topLeft, end: Alignment.bottomRight)),
-                child: const Center(child: Icon(Icons.auto_awesome, size: 72, color: Color(0xffffc857))),
+                decoration: const BoxDecoration(gradient: LinearGradient(colors: [Color(0xff0d47a1), Color(0xff06101d)], begin: Alignment.topLeft, end: Alignment.bottomRight)),
+                child: const Center(child: FootballJersey(number: '27')),
               ),
             ),
           ),
@@ -133,7 +133,57 @@ class _CategoryCard extends StatelessWidget {
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 12), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), leading: Icon(category.icon, size: 30, color: const Color(0xffffc857)), title: Text(category.title), subtitle: Text('${category.subtitle}\n$count καταχωρήσεις'), isThreeLine: true, trailing: const Icon(Icons.chevron_right), onTap: onTap));
+  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 12), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), leading: Icon(category.icon, size: 30, color: const Color(0xff64b5f6)), title: Text(category.title), subtitle: Text('${category.subtitle}\n$count καταχωρήσεις'), isThreeLine: true, trailing: const Icon(Icons.chevron_right), onTap: onTap));
+}
+
+class FootballJersey extends StatelessWidget {
+  const FootballJersey({required this.number, super.key});
+
+  final String number;
+
+  @override
+  Widget build(BuildContext context) {
+    return CustomPaint(
+      size: const Size(120, 110),
+      painter: _FootballJerseyPainter(number: number),
+    );
+  }
+}
+
+class _FootballJerseyPainter extends CustomPainter {
+  const _FootballJerseyPainter({required this.number});
+
+  final String number;
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final body = Path()
+      ..moveTo(size.width * .30, size.height * .18)
+      ..lineTo(size.width * .12, size.height * .34)
+      ..lineTo(size.width * .22, size.height * .58)
+      ..lineTo(size.width * .34, size.height * .48)
+      ..lineTo(size.width * .34, size.height * .92)
+      ..lineTo(size.width * .66, size.height * .92)
+      ..lineTo(size.width * .66, size.height * .48)
+      ..lineTo(size.width * .78, size.height * .58)
+      ..lineTo(size.width * .88, size.height * .34)
+      ..lineTo(size.width * .70, size.height * .18)
+      ..quadraticBezierTo(size.width * .50, size.height * .28, size.width * .30, size.height * .18)
+      ..close();
+
+    canvas.drawShadow(body, Colors.black, 8, true);
+    canvas.drawPath(body, Paint()..color = const Color(0xff1976d2));
+    canvas.drawPath(body, Paint()..color = const Color(0xff90caf9)..style = PaintingStyle.stroke..strokeWidth = 3);
+
+    final textPainter = TextPainter(
+      text: TextSpan(text: number, style: const TextStyle(color: Colors.white, fontSize: 32, fontWeight: FontWeight.w900)),
+      textDirection: TextDirection.ltr,
+    )..layout();
+    textPainter.paint(canvas, Offset((size.width - textPainter.width) / 2, size.height * .45));
+  }
+
+  @override
+  bool shouldRepaint(covariant _FootballJerseyPainter oldDelegate) => oldDelegate.number != number;
 }
 
 class _EntryCard extends StatelessWidget {
