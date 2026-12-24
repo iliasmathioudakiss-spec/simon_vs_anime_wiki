@@ -42,18 +42,25 @@ class WikiHomePage extends StatelessWidget {
             expandedHeight: 230,
             pinned: true,
             centerTitle: true,
+            automaticallyImplyLeading: false,
+            titleSpacing: 0,
             backgroundColor: const Color(0xff0b0a0a),
-            flexibleSpace: FlexibleSpaceBar(
-              title: const Text(
-                'SIMON VS ANIME',
-                style: TextStyle(
-                  fontFamily: 'serif',
-                  fontWeight: FontWeight.w900,
-                  letterSpacing: 1.8,
-                  color: Color(0xfff1e9dd),
-                  shadows: [Shadow(color: Color(0xffff8c1a), blurRadius: 12)],
+            title: const SizedBox(
+              width: double.infinity,
+              child: Center(
+                child: Text(
+                  'SIMON VS ANIME',
+                  style: TextStyle(
+                    fontFamily: 'serif',
+                    fontWeight: FontWeight.w900,
+                    letterSpacing: 1.8,
+                    color: Color(0xfff1e9dd),
+                    shadows: [Shadow(color: Color(0xffff8c1a), blurRadius: 12)],
+                  ),
                 ),
               ),
+            ),
+            flexibleSpace: FlexibleSpaceBar(
               background: Container(
                 child: Stack(
                   fit: StackFit.expand,
