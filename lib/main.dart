@@ -12,11 +12,11 @@ class SimonVsAnimeWikiApp extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xff1976d2), brightness: Brightness.dark);
+    final scheme = ColorScheme.fromSeed(seedColor: const Color(0xffe85d04), brightness: Brightness.dark);
     return MaterialApp(
       title: 'Simon vs Anime Wiki',
       debugShowCheckedModeBanner: false,
-      theme: ThemeData(brightness: Brightness.dark, colorScheme: scheme, scaffoldBackgroundColor: const Color(0xff06101d), cardColor: const Color(0xff0d1b2d), useMaterial3: true),
+      theme: ThemeData(brightness: Brightness.dark, colorScheme: scheme, scaffoldBackgroundColor: const Color(0xff0b0a0a), cardColor: const Color(0xff171313), dividerColor: const Color(0xff49302a), useMaterial3: true),
       home: FutureBuilder<WikiCatalog>(
         future: WikiCatalog.load(),
         builder: (context, snapshot) {
@@ -41,7 +41,7 @@ class WikiHomePage extends StatelessWidget {
           SliverAppBar(
             expandedHeight: 230,
             pinned: true,
-            backgroundColor: const Color(0xff0a0910),
+            backgroundColor: const Color(0xff0b0a0a),
             flexibleSpace: FlexibleSpaceBar(
               title: null,
               background: Container(
@@ -49,11 +49,11 @@ class WikiHomePage extends StatelessWidget {
                   fit: StackFit.expand,
                   children: [
                     Image.asset('assets/images/home_background.png', fit: BoxFit.cover),
-                    Container(color: const Color(0xff06101d).withValues(alpha: .64)),
+                    Container(color: const Color(0xff0b0a0a).withValues(alpha: .66)),
                     Container(
                       decoration: const BoxDecoration(
                         gradient: LinearGradient(
-                          colors: [Color(0x331e88e5), Color(0xcc06101d)],
+                          colors: [Color(0x33ff8c1a), Color(0xcc0b0a0a)],
                           begin: Alignment.topCenter,
                           end: Alignment.bottomCenter,
                         ),
@@ -67,9 +67,9 @@ class WikiHomePage extends StatelessWidget {
                       fontSize: 30,
                       fontWeight: FontWeight.w900,
                       letterSpacing: 2.5,
-                      color: Color(0xffe6f4ff),
+                        color: Color(0xfff1e9dd),
                       shadows: [
-                        Shadow(color: Color(0xff1976d2), blurRadius: 18),
+                          Shadow(color: Color(0xffff8c1a), blurRadius: 18),
                         Shadow(color: Colors.black, offset: Offset(2, 3), blurRadius: 5),
                       ],
                     ),
@@ -79,7 +79,7 @@ class WikiHomePage extends StatelessWidget {
               ),
             ),
           ),
-          SliverToBoxAdapter(child: Padding(padding: const EdgeInsets.fromLTRB(20, 24, 20, 16), child: Text('Το αρχείο ενός κόσμου που βασίζεται σε αληθινά γεγονότα… μπορεί και όχι.', style: Theme.of(context).textTheme.titleMedium?.copyWith(color: Colors.white70, height: 1.4)))),
+          SliverToBoxAdapter(child: Padding(padding: const EdgeInsets.fromLTRB(20, 24, 20, 16), child: Text('Το αρχείο ενός κόσμου που βασίζεται σε αληθινά γεγονότα… μπορεί και όχι.', style: Theme.of(context).textTheme.titleMedium?.copyWith(color: const Color(0xffa99f98), height: 1.4)))),
           SliverToBoxAdapter(
             child: Padding(
               padding: const EdgeInsets.fromLTRB(16, 16, 16, 12),
@@ -167,7 +167,7 @@ class EntryPage extends StatelessWidget {
           const SizedBox(height: 24),
           Text(entry.summary, style: Theme.of(context).textTheme.titleMedium),
           const SizedBox(height: 24),
-          Text(entry.content, style: const TextStyle(height: 1.6, color: Colors.white70)),
+          Text(entry.content, style: const TextStyle(height: 1.6, color: Color(0xffa99f98))),
           if (related.isNotEmpty) ...[
             const SizedBox(height: 32),
             Text('Συνδέσεις', style: Theme.of(context).textTheme.titleLarge),
@@ -187,7 +187,7 @@ class _CategoryCard extends StatelessWidget {
   final VoidCallback onTap;
 
   @override
-  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 12), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), leading: Icon(category.icon, size: 30, color: const Color(0xff64b5f6)), title: Text(category.title), subtitle: Text('${category.subtitle}\n$count καταχωρήσεις'), isThreeLine: true, trailing: const Icon(Icons.chevron_right), onTap: onTap));
+  Widget build(BuildContext context) => Card(margin: const EdgeInsets.only(bottom: 12), child: ListTile(contentPadding: const EdgeInsets.symmetric(horizontal: 18, vertical: 8), leading: Icon(category.icon, size: 30, color: const Color(0xffff8c1a)), title: Text(category.title), subtitle: Text('${category.subtitle}\n$count καταχωρήσεις'), isThreeLine: true, trailing: const Icon(Icons.chevron_right), onTap: onTap));
 }
 
 class _BookCard extends StatelessWidget {

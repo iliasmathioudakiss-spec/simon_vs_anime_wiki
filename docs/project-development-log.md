@@ -253,6 +253,12 @@
 
 Αφαιρέθηκε ο δεύτερος τίτλος του `FlexibleSpaceBar`, ο οποίος εμφανιζόταν κάτω από την εικόνα όταν το hero γινόταν collapsed. Πλέον υπάρχει μόνο ένας τίτλος `SIMON VS ANIME`, κεντραρισμένος πάνω στο artwork με serif typography, glow και shadow.
 
+## Αλλαγή 014 — Νέα παλέτα Ashes, Fire & Ancient Gold
+
+Αντικαταστάθηκε η αρχική μπλε παλέτα με theme που ταιριάζει στα εξώφυλλα και στο background artwork: obsidian `#0B0A0A`, charcoal `#171313`, ember orange `#E85D04`, flame orange `#FF8C1A`, blood red `#9E1B1B`, antique gold `#D6A84F`, ash white `#F1E9DD` και smoke gray `#A99F98`.
+
+Το μπλε αφαιρέθηκε από τον βασικό σχεδιασμό. Το artwork παραμένει το επίκεντρο, ενώ τα overlays, τα cards, τα icons και τα κείμενα πλέον δένουν με τις φωτιές, την τέφρα και τις χρυσές λεπτομέρειες των εικόνων.
+
 ## Αλλαγή 010 — Βιβλία σειράς στην αρχική σελίδα
 
 ### Assets
