@@ -1,3 +1,5 @@
+import 'dart:ui' as ui;
+
 import 'package:flutter/material.dart';
 
 import 'data/wiki_catalog.dart';
@@ -41,28 +43,14 @@ class WikiHomePage extends StatelessWidget {
           SliverAppBar(
             expandedHeight: 230,
             pinned: true,
-            centerTitle: true,
             automaticallyImplyLeading: false,
             titleSpacing: 0,
             backgroundColor: const Color(0xff0b0a0a),
-            title: const SizedBox(
-              width: double.infinity,
-              child: Center(
-                child: Text(
-                  'SIMON VS ANIME',
-                  style: TextStyle(
-                    fontFamily: 'serif',
-                    fontWeight: FontWeight.w900,
-                    letterSpacing: 1.8,
-                    color: Color(0xfff1e9dd),
-                    shadows: [Shadow(color: Color(0xffff8c1a), blurRadius: 12)],
-                  ),
-                ),
-              ),
-            ),
-            flexibleSpace: FlexibleSpaceBar(
-              background: Container(
-                child: Stack(
+            flexibleSpace: LayoutBuilder(
+              builder: (context, constraints) {
+                final collapse = ((230 - constraints.maxHeight) / (230 - kToolbarHeight)).clamp(0.0, 1.0);
+                final titleTop = ui.lerpDouble(92, 12, collapse)!;
+                return Stack(
                   fit: StackFit.expand,
                   children: [
                     Image.asset('assets/images/home_background.png', fit: BoxFit.cover),
@@ -76,9 +64,26 @@ class WikiHomePage extends StatelessWidget {
                         ),
                       ),
                     ),
+                    Positioned(
+                      top: titleTop,
+                      left: 0,
+                      right: 0,
+                      child: const Center(
+                        child: Text(
+                          'SIMON VS ANIME',
+                          style: TextStyle(
+                            fontFamily: 'serif',
+                            fontWeight: FontWeight.w900,
+                            letterSpacing: 1.8,
+                            color: Color(0xfff1e9dd),
+                            shadows: [Shadow(color: Color(0xffff8c1a), blurRadius: 12)],
+                          ),
+                        ),
+                      ),
+                    ),
                   ],
-                ),
-              ),
+                );
+              },
             ),
           ),
           SliverToBoxAdapter(child: Padding(padding: const EdgeInsets.fromLTRB(20, 24, 20, 16), child: Text('Το αρχείο ενός κόσμου που βασίζεται σε αληθινά γεγονότα… μπορεί και όχι.', style: Theme.of(context).textTheme.titleMedium?.copyWith(color: const Color(0xffa99f98), height: 1.4)))),
