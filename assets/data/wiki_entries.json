@@ -69,6 +69,87 @@
       "tags": ["weapon"],
       "content": "Η πλήρης περιγραφή του αντικειμένου θα συμπληρωθεί.",
       "relatedEntryIds": ["simon"]
+    },
+    {
+      "id": "anestis", "category": "characters", "title": "Ανέστης ο Γαμιάς", "summary": "Μαχητής των Anime.", "aliases": ["Ανέστης", "Γαμιάς"], "tags": ["anime", "fighter"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "aris-niarchos", "category": "characters", "title": "Άρης Νιάρχος", "summary": "Μαθητής από το φροντιστήριο Σαββάλα.", "aliases": [], "tags": ["secondary"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "gatopitses", "category": "characters", "title": "Γατόπιτσες", "summary": "Στρατός διαστημικών γατών και πλάσματα φωτός του Κυριακάκη.", "aliases": ["Γατόπιτσες φωτός"], "tags": ["creatures", "collective"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "giorgos", "category": "characters", "title": "Γιώργος", "summary": "Η αληθινή ταυτότητα του Eren.", "aliases": [], "tags": ["identity", "spoiler"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["eren"]
+    },
+    {
+      "id": "dimitris-kyriakakis", "category": "characters", "title": "Δημήτρης Κυριακάκης", "summary": "Ο Θεός του Σύμπαντος.", "aliases": ["Κυριακάκης"], "tags": ["cosmic", "god"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "drapeteusas", "category": "characters", "title": "Ο Δραπετεύσας", "summary": "Φυγάς από το 2020 Bitlife era.", "aliases": ["Δραπετεύσας"], "tags": ["anime", "fugitive"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "evgenidis", "category": "characters", "title": "Ευγενίδης", "summary": "Ο Άρχοντας του AFK και μέλος της Αγίας Τριάδας των Αυτιστικών.", "aliases": [], "tags": ["holy-trinity", "afk"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "eftychis", "category": "characters", "title": "Ευτύχης", "summary": "Ο Ευτύχης των Αδαμών και σύμμαχος των Anime.", "aliases": ["Ευτύχης των Αδαμών"], "tags": ["anime", "ally"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "ilias", "category": "characters", "title": "Ηλίας", "summary": "Η αληθινή ταυτότητα του Moses Daddy Simon.", "aliases": [], "tags": ["identity", "spoiler"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["simon"]
+    },
+    {
+      "id": "karapatis", "category": "characters", "title": "Καραπάτης", "summary": "Τύπος με το μαύρο αυτοκίνητο.", "aliases": [], "tags": ["secondary"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "kyria-tasoula", "category": "characters", "title": "Κυρία Τασούλα", "summary": "Καθηγήτρια Αγγλικών του Ευτύχη.", "aliases": ["Τασούλα"], "tags": ["secondary", "teacher"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "manolis-sbiliris", "category": "characters", "title": "Μανώλης Σμπιλίρης", "summary": "Ο Θρύλος από το Temu και φυγάς του Matrix.", "aliases": ["Μανώλης", "Θρύλος από το Temu"], "tags": ["simon-team", "matrix"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["simon-team"]
+    },
+    {
+      "id": "mpounis", "category": "characters", "title": "Μπούνης", "summary": "Running gag ανάμεσα στις γραμμές των Anime.", "aliases": ["Μ πούνης", "Μπουνης"], "tags": ["running-gag", "anime"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "eftychis-grandfather", "category": "characters", "title": "Παππούς του Ευτύχη", "summary": "Χαρακτήρας που εμφανίζεται σε ανάμνηση.", "aliases": [], "tags": ["lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "titans", "category": "characters", "title": "Τιτάνες", "summary": "Στρατιά πλασμάτων μάχης του Eren.", "aliases": ["Στρατιά του Eren"], "tags": ["creatures", "anime", "collective"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["eren"]
+    },
+    {
+      "id": "tsapalas", "category": "characters", "title": "Τσαπαλάς", "summary": "Ο Άρχοντας του Χαμού και μέλος της Αγίας Τριάδας των Αυτιστικών.", "aliases": ["Τσαπάλας"], "tags": ["holy-trinity"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "tsiros", "category": "characters", "title": "Τσίρο", "summary": "Επιβάτης του 522.", "aliases": ["Τσιρο"], "tags": ["secondary"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "9s1r1", "category": "characters", "title": "Υπερκόσμια φωνή", "summary": "Η φωνή από τον ουρανό πριν την κάθοδο του Δημήτρη Κυριακάκη.", "aliases": ["9S1R1"], "tags": ["mysterious", "lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "faidon", "category": "characters", "title": "Φαίδων", "summary": "Πατέρας του Borbol.", "aliases": [], "tags": ["lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "anime", "category": "characters", "title": "Anime", "summary": "Οι ήρωες και οι δυνάμεις των anime ως σύνολο.", "aliases": ["Τα Anime"], "tags": ["collective", "opposition"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["anime-forces"]
+    },
+    {
+      "id": "bill", "category": "characters", "title": "Bill", "summary": "Χαρακτήρας με το χέρι στον γύψο και την κάμερα Skype.", "aliases": [], "tags": ["secondary"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "blond", "category": "characters", "title": "Blond", "summary": "Ο Καμμένος Μηχανισμός και μέλος της Αγίας Τριάδας των Αυτιστικών.", "aliases": ["Blond Baleffi", "Baleffaman"], "tags": ["holy-trinity"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "borbol", "category": "characters", "title": "Borbol", "summary": "Ο Σκυλοταυροχορευτοβιαστής Δήμαρχος.", "aliases": ["Bobrol"], "tags": ["secondary", "protocol"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "demolisher-paparofski", "category": "characters", "title": "Demolisher Paparofski", "summary": "Η σκοτεινή πλευρά του Θεού Δημήτρη Κυριακάκη.", "aliases": ["Conqueror", "Paparofski"], "tags": ["antagonist", "cosmic"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["dimitris-kyriakakis"]
+    },
+    {
+      "id": "liam-eduardor", "category": "characters", "title": "Liam Eduardor", "summary": "Πολεμιστής δράκων.", "aliases": ["Liam Eduardo", "Eduardor"], "tags": ["anime", "dragon-warrior"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "naruto-uzumaki", "category": "characters", "title": "Naruto Uzumaki", "summary": "Ήρωας anime.", "aliases": ["Naruto"], "tags": ["anime"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+    },
+    {
+      "id": "ryan-kent", "category": "characters", "title": "Ryan Kent", "summary": "Σύμμαχος των Anime που εντάσσεται στη Μεγάλη Συμμαχία.", "aliases": [], "tags": ["anime", "great-alliance"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
     }
   ]
 }
