@@ -14,7 +14,7 @@ const bookCatalog = <Book>[
     title: 'Mossesy',
     coverAsset: 'assets/images/mossesy_cover.jpg',
     description: '',
-    authors: '',
-    status: '',
+    authors: 'Γεώργιος Δεδούσης και Μαθιουδάκης Ηλίας',
+    status: 'Σε εξέλιξη',
   ),
 ];
