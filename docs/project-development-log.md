@@ -291,6 +291,21 @@
 
 Η τιμή που επιστρέφει το `clamp()` μετατράπηκε ρητά σε `double` με `toDouble()`, ώστε να είναι συμβατή με το `ui.lerpDouble()` και να μην προκαλεί type error στον Dart analyzer.
 
+## Αλλαγή 021 — Τεχνικό refactor της εφαρμογής
+
+Η μεγάλη `main.dart` χωρίστηκε σε μικρότερα αρχεία χωρίς αλλαγή της βασικής λειτουργικότητας:
+
+- `lib/app.dart` — MaterialApp και bootstrap φόρτωσης δεδομένων.
+- `lib/theme/app_theme.dart` — κεντρικό dark/fire theme.
+- `lib/pages/home_page.dart` — αρχική σελίδα.
+- `lib/pages/category_page.dart` — σελίδες κατηγοριών και αναζήτηση.
+- `lib/pages/entry_page.dart` — detail pages και related links.
+- `lib/widgets/hero_header.dart` — collapsing hero, artwork και τίτλος.
+- `lib/widgets/book_card.dart`, `category_card.dart`, `entry_card.dart` — επαναχρησιμοποιήσιμα cards.
+- `lib/widgets/loading_page.dart` — loading και error states.
+
+Η `main.dart` πλέον περιέχει μόνο το app entry point. Αυτό μειώνει την πολυπλοκότητα και κάνει τα επόμενα αισθητικά changes ασφαλέστερα.
+
 ## Αλλαγή 010 — Βιβλία σειράς στην αρχική σελίδα
 
 ### Assets
