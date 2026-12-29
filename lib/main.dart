@@ -48,7 +48,7 @@ class WikiHomePage extends StatelessWidget {
             backgroundColor: const Color(0xff0b0a0a),
             flexibleSpace: LayoutBuilder(
               builder: (context, constraints) {
-                final collapse = ((230 - constraints.maxHeight) / (230 - kToolbarHeight)).clamp(0.0, 1.0);
+                final collapse = ((230 - constraints.maxHeight) / (230 - kToolbarHeight)).clamp(0.0, 1.0).toDouble();
                 final titleTop = ui.lerpDouble(98, 11, collapse)!;
                 final titleSize = ui.lerpDouble(30, 18, collapse)!;
                 return Stack(
@@ -74,12 +74,11 @@ class WikiHomePage extends StatelessWidget {
                         ],
                         ),
                       ),
-                    ),
                     Positioned(
                       top: titleTop,
                       left: 0,
                       right: 0,
-                      child: const Center(
+                      child: Center(
                         child: Text(
                           'SIMON VS ANIME',
                           style: TextStyle(

@@ -287,6 +287,10 @@
 
 Η αλλαγή επαναφέρει τη σαφή διάκριση μεταξύ expanded hero και pinned toolbar.
 
+## Αλλαγή 020 — Διόρθωση τύπου collapse interpolation
+
+Η τιμή που επιστρέφει το `clamp()` μετατράπηκε ρητά σε `double` με `toDouble()`, ώστε να είναι συμβατή με το `ui.lerpDouble()` και να μην προκαλεί type error στον Dart analyzer.
+
 ## Αλλαγή 010 — Βιβλία σειράς στην αρχική σελίδα
 
 ### Assets
