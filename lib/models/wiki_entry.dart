@@ -8,6 +8,13 @@ class WikiEntry {
     this.tags = const [],
     this.content = '',
     this.relatedEntryIds = const [],
+    this.imageAsset,
+    this.faction,
+    this.abilities = const [],
+    this.items = const [],
+    this.events = const [],
+    this.appearanceChapters = const [],
+    this.spoiler,
   });
 
   final String id;
@@ -18,6 +25,13 @@ class WikiEntry {
   final List<String> tags;
   final String content;
   final List<String> relatedEntryIds;
+  final String? imageAsset;
+  final String? faction;
+  final List<String> abilities;
+  final List<String> items;
+  final List<String> events;
+  final List<String> appearanceChapters;
+  final String? spoiler;
 
   factory WikiEntry.fromJson(Map<String, dynamic> json) {
     return WikiEntry(
@@ -29,6 +43,13 @@ class WikiEntry {
       tags: _strings(json['tags']),
       content: json['content'] as String? ?? '',
       relatedEntryIds: _strings(json['relatedEntryIds']),
+      imageAsset: json['imageAsset'] as String?,
+      faction: json['faction'] as String?,
+      abilities: _strings(json['abilities']),
+      items: _strings(json['items']),
+      events: _strings(json['events']),
+      appearanceChapters: _strings(json['appearanceChapters']),
+      spoiler: json['spoiler'] as String?,
     );
   }
 
