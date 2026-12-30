@@ -177,7 +177,7 @@
       "id": "naruto-uzumaki", "category": "characters", "title": "Naruto Uzumaki", "summary": "Ήρωας anime.", "aliases": ["Naruto"], "tags": ["anime"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
     },
     {
-      "id": "ryan-kent", "category": "characters", "title": "Ryan Kent", "summary": "Σύμμαχος των Anime που εντάσσεται στη Μεγάλη Συμμαχία.", "aliases": [], "tags": ["anime", "great-alliance"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+      "id": "ryan-kent", "category": "characters", "title": "Ryan Kent", "summary": "Πολεμιστής των Anime με μια σπασμένη κάρτα τεράστιας σκοτεινής δύναμης και γνώστης του παρελθόντος του Δημήτρη Κυριακάκη στο World of Warships.", "aliases": [], "tags": ["anime", "great-alliance"], "content": "Στον επίλογο συνειδητοποιεί ότι η ταχύτητα, το pace, δεν είναι το παν.", "imageAsset": "assets/images/ryan_kent_icon.jpeg", "faction": "Δυνάμεις Anime → Μεγάλη Συμμαχία (Κεφ. 10–11)", "abilities": ["Σκοτεινή επίθεση μέσω της σπασμένης κάρτας", "Τεράστια σκιά που καλύπτει τον ουρανό"], "items": ["Σπασμένη κάρτα", "Όπλο"], "events": ["Εξαπολύει επίθεση και παγώνει από τον Τσίρο (Κεφ. 6)", "Χασμουριέται από το Six Degrees (Κεφ. 7)", "Αποκαλύπτει την ταυτότητα του Demolisher Paparofski (Κεφ. 10)", "Εντάσσεται στη συμμαχία εκδίκησης για τον Ευτύχη (Κεφ. 11)", "Αποχωρεί ήρεμος σε έναν λόφο, λέγοντας ότι το pace δεν είναι το παν (Κεφ. 18)"], "appearanceChapters": ["6", "7", "10", "11", "18"], "spoiler": "Επιβιώνει και κλείνει το arc του αποκηρύσσοντας την εμμονή με το pace (Κεφ. 18).", "relatedEntryIds": []
     }
   ]
 }
