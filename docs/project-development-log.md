@@ -422,3 +422,7 @@
 ## Αλλαγή 037 — Πλήρης καταχώρηση Δημήτρη Κυριακάκη
 
 Προστέθηκε το `assets/images/dimitris_kyriakakis_icon.jpeg` και συμπληρώθηκε ο Δημήτρης Κυριακάκης με τη θεϊκή του περιγραφή, aliases, faction, δυνάμεις, αντικείμενα, γεγονότα, κεφάλαια εμφάνισης, σχέσεις και spoiler για τη σύνδεσή του με τον Demolisher Paparofski.
+
+## Αλλαγή 038 — Πλήρης καταχώρηση Demolisher Paparofski
+
+Προστέθηκε το `assets/images/demolisher_paparofski_icon.jpeg` και συμπληρώθηκε ο Demolisher Paparofski με περιγραφή, aliases, faction, δυνάμεις, αντικείμενα, γεγονότα, κεφάλαια εμφάνισης και spoiler. Οι ασυμφωνίες του βιβλίου για τις ώρες, το πλοίο και την επιστροφή του διατηρήθηκαν ως lore.
