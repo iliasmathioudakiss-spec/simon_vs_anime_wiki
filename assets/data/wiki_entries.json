@@ -147,7 +147,7 @@
       "id": "tsapalas", "category": "characters", "title": "Τσαπαλάς", "summary": "Ο Άρχοντας του Χαμού και μέλος της Αγίας Τριάδας των Αυτιστικών.", "aliases": ["Τσαπάλας"], "tags": ["holy-trinity"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
     },
     {
-      "id": "tsiros", "category": "characters", "title": "Τσίρο", "summary": "Επιβάτης του 522.", "aliases": ["Τσιρο"], "tags": ["secondary"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+      "id": "tsiros", "category": "characters", "title": "Τσίρο", "summary": "Ατάραχος επιβάτης του λεωφορείου 522 που ξέχασε να κατέβει στην Κηφισιά επειδή ήταν χαμένος στις σκέψεις του. Αντιμετωπίζει μια αποκαλυπτική μάχη με απόλυτη απάθεια.", "aliases": ["Τσιρο"], "tags": ["secondary", "bus-522"], "content": "Κατεβαίνει από το 522, πίνει μια φανταστική γουλιά καφέ, λέει «Μπούνης» και παγώνει ολόκληρη τη μάχη πριν συνεχίσει ατάραχος τη διαδρομή του.", "imageAsset": "assets/images/tsiro_icon.jpeg", "items": ["Αόρατη/φανταστική κούπα καφέ"], "events": ["Κατεβαίνει από το 522 στη στάση δίπλα στο πεδίο της μάχης", "Κοιτά τον Μπούνη και λέει «Μπούνης», παγώνοντας τους Eren, Ryan Kent, Petrucci και Simon", "Περιμένει το επόμενο λεωφορείο και ανεβαίνει σε ένα «Υπηρεσιακό», νομίζοντας ότι πάει Μοναστηράκι"], "appearanceChapters": ["6"], "relatedEntryIds": ["mpounis"]
     },
     {
       "id": "9s1r1", "category": "characters", "title": "Υπερκόσμια φωνή", "summary": "Η φωνή από τον ουρανό πριν την κάθοδο του Δημήτρη Κυριακάκη.", "aliases": ["9S1R1"], "tags": ["mysterious", "lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
