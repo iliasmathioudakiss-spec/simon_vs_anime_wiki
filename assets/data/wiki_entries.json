@@ -153,7 +153,7 @@
       "id": "9s1r1", "category": "characters", "title": "Υπερκόσμια φωνή", "summary": "Η φωνή από τον ουρανό πριν την κάθοδο του Δημήτρη Κυριακάκη.", "aliases": ["9S1R1"], "tags": ["mysterious", "lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
     },
     {
-      "id": "faidon", "category": "characters", "title": "Φαίδων", "summary": "Πατέρας του Borbol.", "aliases": [], "tags": ["lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
+      "id": "faidon", "category": "characters", "title": "Φαίδων", "summary": "Ο πατέρας του Borbol.", "aliases": [], "tags": ["lore-only", "family"], "content": "Ο Borbol αναφέρει πως ήρθε η ώρα να γίνει ξανά ελεύθερος όπως εκείνος και βουτάει στη λάβα φωνάζοντας «ΓΙΑ ΤΟΝ ΦΑΙΔΩΝΑΑΑΑΑ!».", "imageAsset": "assets/images/faidon_icon.jpeg", "events": ["Ο Borbol επικαλείται τον Φαίδωνα πριν βουτήξει στη θάλασσα λάβας (Κεφ. 15)"], "appearanceChapters": ["15"], "relatedEntryIds": ["borbol"]
     },
     {
       "id": "anime", "category": "characters", "title": "Anime", "summary": "Οι ήρωες και οι δυνάμεις των anime ως σύνολο.", "aliases": ["Τα Anime"], "tags": ["collective", "opposition"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["anime-forces"]
