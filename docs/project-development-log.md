@@ -426,3 +426,7 @@
 ## Αλλαγή 038 — Πλήρης καταχώρηση Demolisher Paparofski
 
 Προστέθηκε το `assets/images/demolisher_paparofski_icon.jpeg` και συμπληρώθηκε ο Demolisher Paparofski με περιγραφή, aliases, faction, δυνάμεις, αντικείμενα, γεγονότα, κεφάλαια εμφάνισης και spoiler. Οι ασυμφωνίες του βιβλίου για τις ώρες, το πλοίο και την επιστροφή του διατηρήθηκαν ως lore.
+
+## Αλλαγή 039 — Πλήρης καταχώρηση Borbol
+
+Προστέθηκε το `assets/images/borbol_icon.jpeg` και συμπληρώθηκε ο Borbol με περιγραφή, aliases, faction, δυνάμεις, αντικείμενα, γεγονότα, κεφάλαια εμφάνισης και spoiler για την πτώση του στη λάβα.
