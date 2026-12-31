@@ -38,11 +38,18 @@
       "id": "simon-team",
       "category": "factions",
       "title": "Ομάδα Simon",
-      "summary": "Οι υπερασπιστές της πόλης.",
-      "aliases": [],
-      "tags": ["alliance"],
-      "content": "Η σύνθεση και η ιστορία της ομάδας θα συμπληρωθούν.",
-      "relatedEntryIds": ["simon", "alex-costa", "john-petrucci"]
+      "summary": "Η κεντρική ομάδα υπερασπιστών της πόλης, με επικεφαλής τον Moses Daddy Simon.",
+      "aliases": ["Η ομάδα του Simon", "Οι σύμμαχοι του Simon"],
+      "tags": ["alliance", "defenders", "simon-team"],
+      "content": "Η Ομάδα Simon δημιουργείται για να αντιμετωπίσει την εισβολή των Anime και του Eren Yeager και να διατηρήσει την ειρήνη.",
+      "imageAsset": "assets/images/simon_team_icon.jpeg",
+      "faction": "Κύρια παράταξη πρωταγωνιστών → Μεγάλη Συμμαχία από το Κεφ. 11",
+      "abilities": ["Ακατανίκητη δύναμη και αστραπιαία ταχύτητα του Simon", "Ενεργειακά κύματα, φως και ψαλμωδίες του Alex Costa", "Seismic progressive metal riffs και buffs του John Petrucci", "Six Degrees of Inner Turbulence για εξάντληση εχθρών", "Αντίληψη σε αργή κίνηση και «Ανέστης trick» του Μανώλη"],
+      "items": ["Σπαθί του Simon", "Κιθάρα, καλώδιο και πένα του Petrucci", "Κράνος και όπλα του Alex Costa", "Wallpaper του Μανώλη", "Κάμερα Skype και γύψος του Bill", "Φανταστικές κούπες καφέ"],
+      "events": ["Ο Simon νικά τον Eren και χάνει στη ρεβάνς (Κεφ. 1–2)", "Καλεί τους Alex και Petrucci, εξουδετερώνει τον Άρη Νιάρχο και νικούν τον Eren (Κεφ. 3)", "Ηττώνται από τη συμμαχία του Eren με Liam και τον Δραπετεύσαντα (Κεφ. 4)", "Στρατολογούν τον Μανώλη από το Temu και ανατρέπουν τη μάχη (Κεφ. 5)", "Αντιμετωπίζουν τον Ryan Kent και τον Ευτύχη μέχρι να παγώσει η μάχη από τον Τσίρο (Κεφ. 6)", "Εξαντλούν τα Anime με το Six Degrees και χάνουν τον Μανώλη από τον Ανέστη πριν ακουστεί το 9S1R1 (Κεφ. 7)", "Συμφιλιώνονται προσωρινά στη γατοκαφετέρια (Κεφ. 9)", "Από το Κεφ. 11 αποτελούν τον πυρήνα της Μεγάλης Συμμαχίας"],
+      "appearanceChapters": ["1", "2", "3", "4", "5", "6", "7", "9", "10", "11", "14", "15", "18", "19"],
+      "spoiler": "Χάνει τον Μανώλη Σμπιλίρη στο Κεφ. 7. Στο Κεφ. 18 τα υπόλοιπα μέλη αποχωρούν ακολουθώντας τους δικούς τους δρόμους και στο Κεφ. 20 αποκαλύπτεται ότι ο αρχηγός της είναι ο Ηλίας.",
+      "relatedEntryIds": ["simon", "alex-costa", "john-petrucci", "manolis-sbiliris", "aris-niarchos", "bill", "drapeteusas", "anestis", "anime-forces", "demolisher-paparofski", "ilias"]
     },
     {
       "id": "alex-costa",
