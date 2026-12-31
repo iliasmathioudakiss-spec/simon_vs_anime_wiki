@@ -103,6 +103,23 @@
       "relatedEntryIds": ["eren", "titans", "naruto-uzumaki", "liam-eduardor", "drapeteusas", "ryan-kent", "eftychis", "anestis", "mpounis", "simon-team", "demolisher-paparofski", "dimitris-kyriakakis", "giorgos"]
     },
     {
+      "id": "great-alliance",
+      "category": "factions",
+      "title": "Η Μεγάλη Συμμαχία",
+      "summary": "Η ενωμένη δύναμη παλιών εχθρών από την Ομάδα Simon και τις Δυνάμεις Anime που σχηματίζεται για να εξουδετερώσει τον Demolisher Paparofski.",
+      "aliases": ["Μεγάλη Συμμαχία", "Η συμμαχία εκδίκησης"],
+      "tags": ["alliance", "great-alliance", "revenge"],
+      "content": "Σχηματίζεται μετά τη γατοπυρηνική επίθεση του Demolisher Paparofski στον Ευτύχη, με μοναδικό σκοπό την εκδίκηση και την εξουδετέρωση του.",
+      "imageAsset": "assets/images/great_alliance_icon.jpeg",
+      "faction": "Ενωμένη συμμαχία του Μέρους Β’",
+      "abilities": ["Συνδυασμός δυνάμεων Simon, Alex Costa, John Petrucci, Eren, Ανέστη και Ryan Kent", "Πονηριά και παρέμβαση του Alex Costa και του Ευγενίδη στο modulator", "Disconnect/reconnect trick εναντίον του USS Autism"],
+      "items": ["Κιθάρα του Petrucci", "Σπασμένη κάρτα και όπλο του Ryan Kent", "Σπαθί του Ανέστη", "Καφές του Alex, του Petrucci και του Δραπετεύσαντα"],
+      "events": ["Ορκίζονται εκδίκηση για τον Ευτύχη των Αδάμων (Κεφ. 11)", "Γίνονται μάρτυρες της αυτοκαταστροφής της Αγίας Τριάδας (Κεφ. 12)", "Παρακολουθούν την είσοδο του Καραπάτη (Κεφ. 13)", "Ξεγελούν τον Paparofski στο USS Autism και βυθίζουν το πλοίο στη λάσπη (Κεφ. 14)", "Παρακολουθούν την πτώση του Borbol στη λάβα (Κεφ. 15)", "Διαλύεται ειρηνικά μετά την ανάληψη του Paparofski (Κεφ. 18)"],
+      "appearanceChapters": ["11", "12", "13", "14", "15", "18"],
+      "spoiler": "Δεν χρειάζεται να πολεμήσει άμεσα τον Paparofski ή τον Borbol· οι αντίπαλοι εξουδετερώνονται μέσω της Αγίας Τριάδας, του modulator και της κόκκινης μπλούζας. Η παλιά διχοτόμηση επανέρχεται στο Κεφ. 18.",
+      "relatedEntryIds": ["simon-team", "anime-forces", "simon", "alex-costa", "john-petrucci", "eren", "anestis", "ryan-kent", "eftychis", "drapeteusas", "bill", "evgenidis", "liam-eduardor", "demolisher-paparofski", "gatopitses", "borbol"]
+    },
+    {
       "id": "simon-sword",
       "category": "items",
       "title": "Σπαθί Simon",
