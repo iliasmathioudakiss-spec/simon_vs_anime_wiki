@@ -181,7 +181,19 @@
       "id": "eftychis-grandfather", "category": "characters", "title": "Παππούς του Ευτύχη", "summary": "Χαρακτήρας που εμφανίζεται σε ανάμνηση.", "aliases": [], "tags": ["lore-only"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": []
     },
     {
-      "id": "titans", "category": "characters", "title": "Τιτάνες", "summary": "Στρατιά πλασμάτων μάχης του Eren.", "aliases": ["Στρατιά του Eren"], "tags": ["creatures", "anime", "collective"], "content": "Προσωρινή καταχώρηση.", "relatedEntryIds": ["eren"]
+      "id": "titans",
+      "category": "characters",
+      "title": "Τιτάνες",
+      "summary": "Γιγάντια τέρατα που συνθέτουν τη στρατιά του Eren Yeager στην αντεπίθεσή του.",
+      "aliases": ["Στρατιά του Eren"],
+      "tags": ["creatures", "anime", "collective"],
+      "content": "Οι Τιτάνες εισβάλλουν ως απειλητικός στρατός μεγάλης ωμής δύναμης και υποστηρίζουν την επίθεση του Eren στην πόλη του Simon.",
+      "imageAsset": "assets/images/titans_icon.jpeg",
+      "faction": "Δυνάμεις Anime",
+      "abilities": ["Τεράστιο μέγεθος", "Ωμή δύναμη", "Ποδοπάτημα εχθρών και κατασκευών"],
+      "events": ["Εισβάλλουν νύχτα στην πόλη του Simon", "Πανηγυρίζουν όταν ο Eren νικά τον Simon (Κεφ. 2)"],
+      "appearanceChapters": ["2"],
+      "relatedEntryIds": ["eren"]
     },
     {
       "id": "tsapalas",
