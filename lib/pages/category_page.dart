@@ -57,7 +57,9 @@ class _CategoryPageState extends State<CategoryPage> {
             padding: const EdgeInsets.all(16),
             child: TextField(
               decoration: InputDecoration(
-                hintText: 'Αναζήτηση ${widget.category.title.toLowerCase()}...',
+                hintText: widget.category.id == 'characters'
+                    ? 'Αναζήτηση χαρακτήρα...'
+                    : 'Αναζήτηση ${widget.category.title.toLowerCase()}...',
                 prefixIcon: const Icon(Icons.search),
                 filled: true,
                 fillColor: const Color(0xff171313),

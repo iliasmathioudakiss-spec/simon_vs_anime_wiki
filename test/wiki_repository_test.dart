@@ -28,6 +28,12 @@ void main() {
       title: 'Δυνάμεις Anime',
       summary: 'The Anime faction.',
     ),
+    const WikiEntry(
+      id: 'eftychis',
+      category: 'characters',
+      title: 'Ευτύχης',
+      summary: 'Character from Adamades.',
+    ),
   ];
 
   final repository = WikiRepository(entries);
@@ -38,7 +44,7 @@ void main() {
   });
 
   test('filters entries by category', () {
-    expect(repository.byCategory('characters'), hasLength(1));
+    expect(repository.byCategory('characters'), hasLength(2));
     expect(repository.byCategory('items').single.id, 'simon-sword');
   });
 
@@ -46,6 +52,10 @@ void main() {
     expect(repository.search('Σίμον').single.id, 'simon');
     expect(repository.search('central').single.id, 'simon');
     expect(repository.search('weapon').single.id, 'simon-sword');
+  });
+
+  test('search ignores Greek accents', () {
+    expect(repository.search('ευτυχης').single.id, 'eftychis');
   });
 
   test('resolves related entries and reverse links', () {

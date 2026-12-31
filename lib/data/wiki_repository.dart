@@ -13,11 +13,34 @@ class WikiRepository {
   WikiEntry? findById(String id) => _entries[id];
 
   List<WikiEntry> byCategory(String category) {
-    return all.where((entry) => entry.category == category).toList(growable: false);
+    return all
+        .where((entry) => entry.category == category)
+        .toList(growable: false);
+  }
+
+  String _normalizeText(String text) {
+    var normalized = text.trim().toLowerCase();
+    const accentedCharacters = {
+      'ά': 'α',
+      'έ': 'ε',
+      'ή': 'η',
+      'ί': 'ι',
+      'ϊ': 'ι',
+      'ΐ': 'ι',
+      'ό': 'ο',
+      'ύ': 'υ',
+      'ϋ': 'υ',
+      'ΰ': 'υ',
+      'ώ': 'ω',
+    };
+    accentedCharacters.forEach((accented, plain) {
+      normalized = normalized.replaceAll(accented, plain);
+    });
+    return normalized;
   }
 
   List<WikiEntry> search(String query) {
-    final normalizedQuery = query.trim().toLowerCase();
+    final normalizedQuery = _normalizeText(query);
     if (normalizedQuery.isEmpty) return all;
 
     return all.where((entry) {
@@ -27,7 +50,7 @@ class WikiRepository {
         entry.content,
         ...entry.aliases,
         ...entry.tags,
-      ].join(' ').toLowerCase();
+      ].map(_normalizeText).join(' ');
       return searchableText.contains(normalizedQuery);
     }).toList(growable: false);
   }
